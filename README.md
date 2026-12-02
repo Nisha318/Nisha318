@@ -8,7 +8,7 @@ I came to cloud security through networking and infrastructure engineering, so I
 
 CISSP | AWS Security Specialty | AWS Solutions Architect Associate
 
-🔗 [LinkedIn](https://linkedin.com/in/nishapmcd) | 📝 [Blog](https://www.notesbynisha.com) | 🌐 [Portfolio](https://www.nishacloud.com)
+🔗 [LinkedIn](https://linkedin.com/in/nishapmcd) | 🌐 [Portfolio](https://notesbynisha.com) | 📝 [Blog](https://dev.to/nisha_mcdonnell_313b6b294)
 
 ---
 
@@ -44,81 +44,15 @@ CISSP | AWS Security Specialty | AWS Solutions Architect Associate
 
 ## 🚀 Featured Projects
 
-### Container Security
-
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [From Docker to EKS: A Security-First Progression](https://github.com/Nisha318/container-security-progression) | Docker, EKS, Trivy, OpenTofu, GitHub Actions | Stage-by-stage container security build from local Docker through managed Kubernetes, with NIST 800-53 mapping at each layer |
-| [Container Security Scanning Pipeline](https://github.com/Nisha318/trivy-image-scan-pipeline) | Trivy, GitHub Actions | Automated image scanning with CVE reporting and policy enforcement gates |
-
-### DevSecOps Pipelines
-
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [Application Vulnerability Scanning Pipeline](https://github.com/Nisha318/app-vuln-scanning) | Semgrep, Gitleaks, NJSScan, DefectDojo, GitHub Actions | Multi-tool SAST and secrets scanning pipeline with pre-commit hooks and DefectDojo integration; maps to NIST 800-53 |
+| [Operation Aegis](https://github.com/Nisha318/operation-aegis) | GitHub Actions, Semgrep, Trivy, CodeQL | DevSecOps capstone: automated security gates for code and dependency scanning on a FastAPI demo banking app |
 | [Terraform Flask Lab](https://github.com/Nisha318/terraform-flask-lab) | OpenTofu, Flask, GitHub Actions OIDC, S3 backend | Flask on AWS EC2 via OpenTofu with OIDC-based CI/CD, remote state, and NIST 800-53 control mapping |
+| [Application Vulnerability Scanning Pipeline](https://github.com/Nisha318/app-vuln-scanning) | Semgrep, Gitleaks, NJSScan, DefectDojo, GitHub Actions | Multi-tool SAST and secrets scanning pipeline with pre-commit hooks and DefectDojo integration, mapped to NIST 800-53 |
+| [AWS Config Auto-Remediation](https://github.com/Nisha318/config-auto-revoke-sg) | AWS Config, Lambda, CloudWatch Events | Lambda-based security group remediation that automates NIST 800-53 SC-7 in real time |
 
-### Cloud Security Automation
-
-<table>
-<tr>
-<td width="50%">
-
-**⚙️ AWS Config Auto-Remediation**
-- Lambda-based security group remediation
-- CloudWatch Events for real-time response
-- NIST 800-53 SC-7 control automation
-- [View Project →](https://github.com/Nisha318/config-auto-revoke-sg)
-
-</td>
-<td width="50%">
-
-**🔐 Azure AD + AWS SAML SSO Federation**
-- Cross-cloud identity federation
-- SAML trust policy configuration
-- Troubleshooting and debugging methodology
-- [View Project →](https://github.com/Nisha318)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**🏗️ 3-Tier AWS VPC with Terraform**
-- Production-grade network architecture
-- Security group automation and least privilege
-- Multi-AZ resilient design
-- [View Project →](https://github.com/Nisha318/Terraform-Modules)
-
-</td>
-<td width="50%">
-
-**🌐 Zero Trust Network Architecture**
-- Azure Firewall policy automation
-- Micro-segmentation implementation
-- Site-to-Site VPN configurations
-- [View Project →](https://github.com/Nisha318/cloud-network-segmentation)
-
-</td>
-</tr>
-</table>
-
-### Vulnerability & Compliance Management
-
-- **[OpenVAS Vulnerability Assessment](https://nisha318.github.io/Vulnerability-Scanning-with-OpenVAS-Unveiling-Cybersecurity-Insights/)** - Complete vulnerability analysis workflow with remediation tracking
-- **[Nmap Network Scanning](https://nisha318.github.io/Vulnerability-Scanning-with-Nmap-Network-Scanning/)** - Automated network discovery and security posture assessment
-- **[AWS Security Posture Checker](https://github.com/Nisha318)** - Python/boto3 tool combining EC2 inventory and S3 security auditing
-
-### Threat Detection & Security Operations
-
-- **[Azure Sentinel Live Attack Map](https://github.com/Nisha318/Sentinel-SIEM-Projects/tree/main/Azure%20Sentinel%20Map%20With%20LIve%20Cyber%20Attacks!)** - Real-time threat visualization and geo-mapping
-- **[Incident Handling with Splunk](https://github.com/Nisha318/Incident-Response-and-Handling/tree/main/Incident%20Handling%20with%20Splunk)** - End-to-end incident response workflows
-
-### Offensive Security & Red Team
-
-- **[Active Directory Penetration Testing](https://github.com/Nisha318/Ethical-Hacking-Penetration-Testing/blob/main/Active%20Directory%20Attacks/README.md)** - Full AD attack chain lab environment
-- **[Hack the Box Walkthroughs](https://github.com/Nisha318/hack-the-box-walkthroughs)** - CTF solutions and exploitation techniques
-- **[Penetration Testing Notes](https://github.com/Nisha318/pentest-notes-by-nisha/blob/main/SUMMARY.md)** - Comprehensive offensive security reference
+🌐 **[See all projects on notesbynisha.com](https://notesbynisha.com/#projects)**
 
 ---
 
@@ -189,7 +123,8 @@ CISSP | AWS Security Specialty | AWS Solutions Architect Associate
 I'm always interested in talking through cloud security engineering, compliance automation, and DevSecOps pipeline design. Reach out any time.
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nishapmcd)
-[![Blog](https://img.shields.io/badge/Blog-notesbynisha.com-0A0A0A?style=for-the-badge&logoColor=white)](https://www.notesbynisha.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-notesbynisha.com-0A0A0A?style=for-the-badge&logoColor=white)](https://notesbynisha.com)
+[![Blog](https://img.shields.io/badge/Blog-dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/nisha_mcdonnell_313b6b294)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nisha318)
 
 ---
