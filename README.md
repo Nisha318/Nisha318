@@ -106,6 +106,7 @@ CISSP | AWS Security Specialty | AWS Solutions Architect Associate
 ## 🎓 Community
 
 - 💡 **GRC Engineering Club** - Member and active participant in builder sessions
+- 🛡️ **The DevSec Blueprint** - Community member and builder session participant
 - 🤝 **WiCyS** - Active mentor in the Professional Mentorship Program
 - 💬 **Black Tech Network Texas** - Facebook group moderator
 - 🔐 **Digital Defense Foundation** - Cybersecurity group moderator
