@@ -47,6 +47,7 @@ CISSP | AWS Security Specialty | AWS Solutions Architect Associate
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [From Docker to EKS: A Security-First Progression](https://github.com/Nisha318/container-security-progression) | Docker, EKS, Trivy, OpenTofu, GitHub Actions | Stage-by-stage container security build from local Docker through managed Kubernetes, with NIST 800-53 mapping at each layer |
+| [Operation Sentinel](https://github.com/Nisha318/operation-sentinel) | Terraform, EventBridge, Lambda, CloudTrail, OPA, Checkov | Self-healing AWS environment that detects, quarantines, and audits over-privileged IAM roles and public S3 buckets as they appear |
 | [Operation Aegis](https://github.com/Nisha318/operation-aegis) | GitHub Actions, Semgrep, Trivy, CodeQL | DevSecOps capstone: automated security gates for code and dependency scanning on a FastAPI demo banking app |
 | [Terraform Flask Lab](https://github.com/Nisha318/terraform-flask-lab) | OpenTofu, Flask, GitHub Actions OIDC, S3 backend | Flask on AWS EC2 via OpenTofu with OIDC-based CI/CD, remote state, and NIST 800-53 control mapping |
 | [Application Vulnerability Scanning Pipeline](https://github.com/Nisha318/app-vuln-scanning) | Semgrep, Gitleaks, NJSScan, DefectDojo, GitHub Actions | Multi-tool SAST and secrets scanning pipeline with pre-commit hooks and DefectDojo integration, mapped to NIST 800-53 |
